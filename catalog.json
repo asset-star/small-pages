@@ -1,0 +1,13 @@
+{
+  "books": [
+    {
+      "id": "grok-bot-12weol-meil-yeongeogongbu-jeongri",
+      "title": "Grok Bot 12월 메일 영어공부 정리",
+      "category": "영어공부",
+      "description": "Grok Bot 12월 메일에서 뽑은 영어 공부 정리",
+      "added": "2026-12-28",
+      "path": "grok-bot-12weol-meil-yeongeogongbu-jeongri.html",
+      "tags": ["영어", "메일", "Grok Bot"]
+    }
+  ]
+}
