@@ -1,6 +1,22 @@
 {
   "books": [
     {
+      "id": "james-clear-2026-12-29",
+      "kind": "book",
+      "title": "James Clear 12월 29일 영어공부 정리",
+      "category": "영어공부",
+      "description": "James Clear 3-2-1 뉴스레터 가입 환영 메일을 문장별로: 영어 원문 → 한국어 해석 → 주요 단어·숙어 → 뉘앙스와 쓰임 해설. 문장별 듣기와 암기 모드 포함.",
+      "added": "2026-12-29",
+      "path": "james-clear-2026-12-29.html",
+      "tags": [
+        "영어",
+        "영어공부",
+        "이메일",
+        "James Clear",
+        "문장별 해석"
+      ]
+    },
+    {
       "id": "morning-brew-2026-12-29",
       "kind": "book",
       "title": "Morning Brew 12월 29일 영어공부 정리",
