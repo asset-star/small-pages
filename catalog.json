@@ -1,6 +1,22 @@
 {
   "books": [
     {
+      "id": "morning-brew-2026-12-29-photos-of-the-year",
+      "kind": "book",
+      "title": "Morning Brew 12월 29일 영어공부 정리 · Photos of the Year",
+      "category": "비즈니스 영어",
+      "description": "Morning Brew 'Photos of the Year' 2026년 결산 메일을 문장별로: 영어 원문 → 한국어 해석 → 주요 단어·숙어 → 뉘앙스와 쓰임 해설. 문장별 듣기와 암기 모드 포함.",
+      "added": "2026-12-29",
+      "path": "morning-brew-2026-12-29-photos-of-the-year.html",
+      "tags": [
+        "영어",
+        "영어공부",
+        "이메일",
+        "Morning Brew",
+        "문장별 해석"
+      ]
+    },
+    {
       "id": "transformer-supercycle-2026-12-29",
       "kind": "book",
       "title": "The Transformer Supercycle 영어공부 정리",
