@@ -1,6 +1,24 @@
 {
   "books": [
     {
+      "id": "transformer-supercycle-2026-12-29",
+      "kind": "book",
+      "title": "The Transformer Supercycle 영어공부 정리",
+      "category": "비즈니스 영어",
+      "description": "McKinsey ‘The transformer supercycle: Why demand is outrunning supply’ 리포트를 문장별로: 영어 원문 → 한국어 해석 → 주요 단어·숙어 → 뉘앙스와 쓰임 해설. 문장별 듣기와 암기 모드 포함.",
+      "added": "2026-12-29",
+      "path": "transformer-supercycle-2026-12-29.html",
+      "tags": [
+        "영어",
+        "영어공부",
+        "리포트",
+        "McKinsey",
+        "변압기",
+        "에너지",
+        "문장별 해석"
+      ]
+    },
+    {
       "id": "james-clear-2026-12-29",
       "kind": "book",
       "title": "James Clear 12월 29일 영어공부 정리",
