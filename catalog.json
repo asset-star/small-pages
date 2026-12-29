@@ -1,13 +1,33 @@
 {
   "books": [
     {
+      "id": "morning-brew-2026-12-29",
+      "kind": "book",
+      "title": "Morning Brew 12월 29일 영어공부 정리",
+      "category": "영어공부",
+      "description": "Morning Brew 가입 환영 메일을 문장별로: 영어 원문 → 한국어 해석 → 주요 단어·숙어 → 뉘앙스와 쓰임 해설. 문장별 듣기와 암기 모드 포함.",
+      "added": "2026-12-29",
+      "path": "morning-brew-2026-12-29.html",
+      "tags": [
+        "영어",
+        "영어공부",
+        "이메일",
+        "Morning Brew",
+        "문장별 해석"
+      ]
+    },
+    {
       "id": "grok-bot-12weol-meil-yeongeogongbu-jeongri",
       "title": "Grok Bot 12월 메일 영어공부 정리",
       "category": "영어공부",
       "description": "Grok Bot 12월 메일에서 뽑은 영어 공부 정리",
       "added": "2026-12-28",
       "path": "grok-bot-12weol-meil-yeongeogongbu-jeongri.html",
-      "tags": ["영어", "메일", "Grok Bot"]
+      "tags": [
+        "영어",
+        "메일",
+        "Grok Bot"
+      ]
     }
   ]
 }
