@@ -1,6 +1,23 @@
 {
   "books": [
     {
+      "id": "complex-prepositions-relative-pronouns-2026-12-30",
+      "kind": "book",
+      "title": "복합전치사와 관계대명사의 결합 · 영어 문법 학습",
+      "category": "비즈니스 영어",
+      "description": "문장 해석에서 출발해 전치사·복합전치사·관계대명사·전치사+관계대명사의 결합까지 7단계로 정리한 비즈니스 영어 문법 학습. 단계별 원어민 발음 듣기와 4문항 이해도 퀴즈 포함.",
+      "added": "2026-12-30",
+      "path": "complex-prepositions-relative-pronouns-2026-12-30.html",
+      "tags": [
+        "영어",
+        "영어공부",
+        "영문법",
+        "복합전치사",
+        "관계대명사",
+        "비즈니스 영어"
+      ]
+    },
+    {
       "id": "morning-brew-2026-12-29-photos-of-the-year",
       "kind": "book",
       "title": "Morning Brew 12월 29일 영어공부 정리 · Photos of the Year",
