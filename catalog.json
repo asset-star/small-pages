@@ -1,6 +1,22 @@
 {
   "books": [
     {
+      "id": "morning-brew-2026-12-31-level-up-brew",
+      "kind": "book",
+      "title": "Morning Brew 12월 31일 영어공부 정리 · Level Up Brew",
+      "category": "비즈니스 영어",
+      "description": "Morning Brew 연말호 'Level Up Brew'를 문장별로: 영어 원문 → 한국어 해석 → 주요 단어·숙어 → 뉘앙스와 쓰임 해설. AI가 성장을 돕는 법과 막는 법, 목표 대신 시스템이라는 새해 조언. 문장별 듣기와 암기 모드 포함.",
+      "added": "2026-12-31",
+      "path": "morning-brew-2026-12-31-level-up-brew.html",
+      "tags": [
+        "영어",
+        "영어공부",
+        "이메일",
+        "Morning Brew",
+        "문장별 해석"
+      ]
+    },
+    {
       "id": "complex-prepositions-relative-pronouns-2026-12-30",
       "kind": "book",
       "title": "복합전치사와 관계대명사의 결합 · 영어 문법 학습",
