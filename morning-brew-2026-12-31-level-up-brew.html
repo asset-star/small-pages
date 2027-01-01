@@ -483,7 +483,9 @@ a{color:var(--accent);word-break:break-all}
     var on = document.body.classList.toggle('check');
     btn.textContent = on ? '암기 모드 끄기 (해석 보기)' : '암기 모드 켜기 (해석 가리기)';
   });
-  var audio = new Audio();
+  var audio = document.createElement('audio');
+  audio.hidden = true;
+  document.body.appendChild(audio);
   document.querySelectorAll('[data-say][data-audio]').forEach(function(b){
     b.addEventListener('click', function(){
       audio.pause();
