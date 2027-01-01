@@ -1,6 +1,22 @@
 {
   "books": [
     {
+      "id": "james-clear-2027-01-01",
+      "kind": "book",
+      "title": "James Clear 1월 1일 영어공부 정리 · Happy New Year!",
+      "category": "비즈니스 영어",
+      "description": "James Clear 3-2-1 뉴스레터 새해 첫 편 'Happy New Year!'를 문장별로: 영어 원문 → 한국어 해석 → 주요 단어·숙어 → 뉘앙스와 쓰임 해설. 아이디어 3·인용 2·질문 1 구성. 문장별 듣기와 암기 모드 포함.",
+      "added": "2027-01-01",
+      "path": "james-clear-2027-01-01.html",
+      "tags": [
+        "영어",
+        "영어공부",
+        "이메일",
+        "James Clear",
+        "문장별 해석"
+      ]
+    },
+    {
       "id": "morning-brew-2026-12-31-level-up-brew",
       "kind": "book",
       "title": "Morning Brew 12월 31일 영어공부 정리 · Level Up Brew",
