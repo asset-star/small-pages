@@ -1,6 +1,22 @@
 {
   "books": [
     {
+      "id": "morning-brew-2027-01-02",
+      "kind": "book",
+      "title": "Morning Brew 1월 2일 영어공부 정리 · Reengaged",
+      "category": "비즈니스 영어",
+      "description": "Morning Brew 'Reengaged'를 문장별로: 영어 원문 → 한국어 해석 → 주요 단어·숙어 → 뉘앙스와 쓰임 해설. 새해 첫 주말의 시장 결산, 이란 확전, 쿠바 정보, 새 의회 전망까지. 문장별 듣기와 암기 모드 포함.",
+      "added": "2027-01-02",
+      "path": "morning-brew-2027-01-02.html",
+      "tags": [
+        "영어",
+        "영어공부",
+        "이메일",
+        "Morning Brew",
+        "문장별 해석"
+      ]
+    },
+    {
       "id": "james-clear-2027-01-01",
       "kind": "book",
       "title": "James Clear 1월 1일 영어공부 정리 · Happy New Year!",
